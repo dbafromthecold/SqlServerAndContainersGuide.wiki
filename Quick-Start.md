@@ -1,3 +1,5 @@
+This guide will get you up and running with SQL Server in a Docker container in a couple of minutes. For a breakdown of what each line of code does check out the [Quick Start Explained](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Quick-Start-Explained) page.
+
 To get a container up and running quickly, you can run: -
 
     docker container run -d -p 1433:1433 `
