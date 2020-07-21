@@ -6,12 +6,18 @@ To get a container up and running quickly, you can run
     --name sqlcontainer1 `
     mcr.microsoft.com/mssql/server:2019-latest
 
+[[/images/1.QuickStart/1.docker_container_run.png]]
+
 Execute that, the image will be pulled down for you. You can check this by running: -
 
     docker image ls
 
+[[/images/1.QuickStart/2.docker_images.png]]
+
 And you can then confirm that your container is running: -
 
     docker container ls -a
+
+[[/images/1.QuickStart/3.docker_container_ls.png]]
 
 If your container is up and running you will be able to connect to it in SSMS or ADS via _**localhost**_
