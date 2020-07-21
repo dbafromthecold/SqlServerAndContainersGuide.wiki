@@ -6,6 +6,8 @@ To get a container up and running quickly, you can run
     --name sqlcontainer1 `
     mcr.microsoft.com/mssql/server:2019-latest
 
+![Docker Run](/images/1.QuickStart/1.docker_container_run.png)
+
 Execute that, the image will be pulled down for you. You can check this by running: -
 
     docker image ls
