@@ -1,4 +1,4 @@
-To get a container up and running quickly, you can run
+To get a container up and running quickly, you can run: -
 
     docker run -d -p 1433:1433 `
     --env ACCEPT_EULA=Y `
