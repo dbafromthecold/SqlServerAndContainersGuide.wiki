@@ -8,7 +8,7 @@ To get a container up and running quickly, you can run
 
 Execute that, the image will be pulled down for you. You can check this by running: -
 
-    docker images ls
+    docker image ls
 
 And you can then confirm that your container is running: -
 
