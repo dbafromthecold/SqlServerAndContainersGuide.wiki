@@ -20,4 +20,6 @@ And you can then confirm that your container is running: -
 
 [[/images/1.QuickStart/3.docker_container_ls.png]]
 
-If your container is up and running you will be able to connect to it in SSMS or ADS via _**localhost**_
+If your container is up and running you will be able to connect to it in SSMS or ADS via servername _**localhost**_ and password _**Testing1122**_
+
+[[/images/1.QuickStart/4.connected_in_ssms.png]]
