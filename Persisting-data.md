@@ -33,16 +33,16 @@ Let's run through that here.
 
 First thing we need to do is grant the mssql user access to the location mapped to the mssqluser volume. We need to do this as SQL Server 2019 by default does not run as root within the container, it runs under the mssql user: -
 
-    docker exec -u 0 testcontainer8 bash -c "chown -R mssql /var/opt/sqlserver"
+    docker exec -u 0 sqlcontainer1 bash -c "chown -R mssql /var/opt/sqlserver"
 
 Now we can create a database: -
 
-    mssql-cli -S localhost,16110 -U sa -P Testing1122 `
-    -Q "CREATE DATABASE [DatabaseD] ON PRIMARY (NAME='DatabaseD',FILENAME='/var/opt/sqlserver/DatabaseD.mdf') LOG ON (NAME='DatabaseD_log',FILENAME='/var/opt/sqlserver/DatabaseD_log.ldf');"
+    mssql-cli -S localhost,15789 -U sa -P Testing1122 `
+    -Q "CREATE DATABASE [testdatabase] ON PRIMARY (NAME='testdatabase',FILENAME='/var/opt/sqlserver/testdatabase.mdf') LOG ON (NAME='testdatabase_log',FILENAME='/var/opt/sqlserver/testdatabase_log.ldf');"
 
 Check that the database has been created: -
 
-    mssql-cli -S localhost,16110 -U sa -P Testing1122 -Q "SELECT [name] FROM sys.databases;"
+    mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "SELECT [name] FROM sys.databases;"
 
 And now let's blow away that container: -
 
@@ -69,6 +69,6 @@ So let's now spin up another container, remapping the volumes: -
 
 And let's check that our database is there: -
 
-    mssql-cli -S localhost,16120 -U sa -P Testing1122 -Q "SELECT [name] FROM sys.databases;"
+    mssql-cli -S localhost,15799 -U sa -P Testing1122 -Q "SELECT [name] FROM sys.databases;"
 
 Excellent! By using named volumes we've persisted a database from one container to another!
