@@ -42,11 +42,11 @@ The -a flag shows all containers and the [container ls]( https://docs.docker.com
 
 If we want to clean up the output of that a little bit we could run: -
 
-docker container ls -a --format "table {{.Names }}\t{{ .Image }}\t{{ .Status }}\t{{.Ports}}"
+    docker container ls -a --format "table {{.Names }}\t{{ .Image }}\t{{ .Status }}\t{{.Ports}}"
 
 I'll go through this in more detail in a later wiki page but for now, let's move on and check the SQL logs: -
 
-docker container logs sqlcontainer1
+    docker container logs sqlcontainer1
 
 Cool! A nice and easy way to view the SQL Server error log!
 
