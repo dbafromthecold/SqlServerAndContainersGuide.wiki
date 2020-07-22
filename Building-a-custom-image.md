@@ -37,42 +37,41 @@ So let's go ahead and build our custom image: -
 
     docker image build -t sqlimage1 .
 
+Note the "." at the end. This is saying that the dockerfile is in the current location that I'm at in my terminal. You can specify a filepath here.
 
+Let the command complete and then we can check our local images: -
 
+    docker image ls
 
-# check image
-docker image ls
+Cool! Let's go ahead and run a container from that image: -
 
+    docker container run -d `
+    -p 15789:1433 `
+    --env ACCEPT_EULA=Y
+    --env MSSQL_SA_PASSWORD=Testing1122 `
+    --name sqlcontainer1 `
+    testimage1
 
+Confirm that the container is running: -
 
+    docker container ls -a
 
-# run container from custom image
-docker container run -d `
--p 15555:1433 `
---env MSSQL_SA_PASSWORD=Testing1122 `
---name testcontainer5 `
-testimage1
+And let's check the folder: -
 
+    docker exec sqlcontainer1 /bin/bash -c "ls -al /var/opt/sqlserver"
 
+The mssql user is the owner! Ok that means we can run: -
 
-
-# check container is running
-docker container ls -a --format "table {{.Names }}\t{{ .Image }}\t{{ .Status }}\t{{.Ports}}"
-
-
-
-
-# get sql version
-mssql-cli -S localhost,15555 -U sa -P Testing1122 -Q "SELECT @@VERSION AS [Version];"
+    mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "CREATE DATABASE [testdatabase]"
  
+No need to manually go in and change the owner! Our database is created!
 
+We can check it's there by running: -
 
+    mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "SELECT [name] FROM sys.databases;"
 
-# check databases
-mssql-cli -S localhost,15555 -U sa -P Testing1122 -Q "SELECT [name] FROM sys.databases;"
+And confirm it's file locations: -
 
+    mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "USE [testdatabase]; EXEC sp_helpfile;"
 
-
-
-# clean up
-docker container rm $(docker container ls -aq) -f
+So that's how to use a custom image to allow us to create databases in a custom location for SQL Server 2019 without having to manually grant the mssql user access to the folder.
