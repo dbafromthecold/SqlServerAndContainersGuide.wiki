@@ -1,4 +1,4 @@
-COMPOSE!!!!
+[Docker Compose](https://docs.docker.com/compose/) is a really handy tool for spinning up 1+ containers. In this wiki we'll go through a very basic compose file and how to use it to spin up SQL Server 2019.
 
 Here is a basic compose file: -
 
