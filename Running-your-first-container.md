@@ -56,7 +56,7 @@ Let's connect to SQL. We could connect in SSMS with localhost,15789 or with the 
 
 If we wanted to jump into the container itself, we can run: -
 
-    docker container exec -it testcontainer1 bash
+    docker container exec -it sqlcontainer1 bash
 
 And then run the following to have a look at the system databases: -
 
