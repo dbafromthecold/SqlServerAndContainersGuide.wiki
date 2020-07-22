@@ -50,7 +50,7 @@ Cool! Let's go ahead and run a container from that image: -
     --env ACCEPT_EULA=Y
     --env MSSQL_SA_PASSWORD=Testing1122 `
     --name sqlcontainer1 `
-    testimage1
+    sqlimage1
 
 Confirm that the container is running: -
 
