@@ -47,7 +47,7 @@ Cool! Let's go ahead and run a container from that image: -
 
     docker container run -d `
     -p 15789:1433 `
-    --env ACCEPT_EULA=Y
+    --env ACCEPT_EULA=Y `
     --env MSSQL_SA_PASSWORD=Testing1122 `
     --name sqlcontainer1 `
     sqlimage1
@@ -58,11 +58,11 @@ Confirm that the container is running: -
 
 And let's check the folder: -
 
-    docker exec sqlcontainer1 /bin/bash -c "ls -al /var/opt/sqlserver"
+    docker exec sqlcontainer1 /bin/bash -c "ls -al /var/opt/"
 
 The mssql user is the owner! Ok that means we can run: -
 
-    mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "CREATE DATABASE [testdatabase]"
+    mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "CREATE DATABASE [testdatabase];"
  
 No need to manually go in and change the owner! Our database is created!
 
