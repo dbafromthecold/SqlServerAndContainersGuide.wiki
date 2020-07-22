@@ -25,3 +25,5 @@ And you can then confirm that your container is running: -
 If your container is up and running you will be able to connect to it in SSMS or ADS via servername _**localhost**_ and password _**Testing1122**_
 
 [[/images/1.QuickStart/4.connected_in_ssms.png]]
+
+And that's a real quick start into SQL Server running in a Docker container. Check out the rest of the wiki for more information!
