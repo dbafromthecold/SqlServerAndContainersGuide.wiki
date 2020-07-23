@@ -37,11 +37,15 @@ So let's go ahead and build our custom image: -
 
     docker image build -t sqlimage1 .
 
+[[/images/4.BuildingACustomImage/1.docker_build.png]]
+
 Note the "." at the end. This is saying that the dockerfile is in the current location that I'm at in my terminal. You can specify a filepath here.
 
 Let the command complete and then we can check our local images: -
 
     docker image ls
+
+[[/images/4.BuildingACustomImage/2.docker_image_ls.png]]
 
 Cool! Let's go ahead and run a container from that image: -
 
@@ -52,26 +56,38 @@ Cool! Let's go ahead and run a container from that image: -
     --name sqlcontainer1 `
     sqlimage1
 
+[[/images/4.BuildingACustomImage/3.docker_container_run.png]]
+
 Confirm that the container is running: -
 
     docker container ls -a
+
+[[/images/4.BuildingACustomImage/4.docker_container_ls.png]]
 
 And let's check the folder: -
 
     docker exec sqlcontainer1 /bin/bash -c "ls -al /var/opt/"
 
+[[/images/4.BuildingACustomImage/5.docker_exec.png]]
+
 The mssql user is the owner! Ok that means we can run: -
 
     mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "CREATE DATABASE [testdatabase];"
- 
+
+[[/images/4.BuildingACustomImage/6.mssql_cli_create_database.png]]
+
 No need to manually go in and change the owner! Our database is created!
 
 We can check it's there by running: -
 
     mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "SELECT [name] FROM sys.databases;"
 
+[[/images/4.BuildingACustomImage/7.mssql_cli_get_databases.png]]
+
 And confirm it's file locations: -
 
     mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "USE [testdatabase]; EXEC sp_helpfile;"
+
+[[/images/4.BuildingACustomImage/8.mssql_cli_get_files.png]]
 
 So that's how to use a custom image to allow us to create databases in a custom location for SQL Server 2019 without having to manually grant the mssql user access to the folder.
