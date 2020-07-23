@@ -17,6 +17,8 @@ So now we can pull down an image with: -
 
     docker image pull mcr.microsoft.com/mssql/server:2019-CU5-ubuntu-18.04
 
+[[/images/2.RunningYourFirstContainer/1.docker_image_pull.png]]
+
 Here we're pulling down SQL Server 2019 CU5 Ubuntu 18.04 image. I know we could just put the image into our docker container run statement but I like to pull my images down first.
 
 Once the pull is complete we can verify that the image is on our local machine with: -
