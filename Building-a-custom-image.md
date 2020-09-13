@@ -1,4 +1,4 @@
-In the [Persisting Data](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data) wiki we used docker named volumes to persist databases from one container to another but we had a manual step to perform before we could create a database in a custom location: -
+In the [Persisting Data using Named Volumes](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-named-volumes) section of this wiki we used docker named volumes to persist databases from one container to another but we had a manual step to perform before we could create a database in a custom location: -
 
     docker exec -u 0 testcontainer8 bash -c "chown -R mssql /var/opt/sqlserver"
 
