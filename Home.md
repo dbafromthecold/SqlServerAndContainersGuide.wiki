@@ -28,4 +28,4 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [More advanced Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/More-advanced-Docker-Compose)
 
 ### 6. Non-root containers
-> [Why SQL running as root is a bad thing]
+> [Why SQL running as root is a bad thing](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Why-SQL-running-as-root-is-a-bad-thing)
