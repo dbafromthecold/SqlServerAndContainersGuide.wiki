@@ -15,7 +15,7 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [Pull down an image and spin up a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-your-first-container)
 
 ### 3.Persisting Data
-> [Persisting data using named volumes](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data)<br>
+> [Persisting data using named volumes](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-named-volumes)<br>
 > [Persisting data using data volume containers](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-data-volume-containers)<br>
 > [Persisting data using bind mounts (volumes from the host)](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-bind-mounts)
 
