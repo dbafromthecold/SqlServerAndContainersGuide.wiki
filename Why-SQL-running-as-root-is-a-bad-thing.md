@@ -13,7 +13,7 @@ and have a look at the top three lines of the log: -
 
    docker logs testcontainer1 | head -3
 
-[[/images/6.Non-rootContainers/sql_non_root_container.png]]
+[[/images/6.NonrootContainers/sql_non_root_container.png]]
 
 [[/images/6.Non-rootContainers/sql_non_root_container.png]]
 
