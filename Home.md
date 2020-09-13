@@ -21,6 +21,7 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 
 ### 4.Building a custom image
 > [Learn how to build a custom SQL Server 2019 container image](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Building-a-custom-image)
+> [Build a custom SQL Server image from scratch](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Build-a-custom-SQL-Server-image-from-scratch)
 
 ### 5.Docker Compose
 > [An introduction to Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Docker-Compose)
