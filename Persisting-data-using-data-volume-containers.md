@@ -55,7 +55,7 @@ Cool, we're all set to create a database: -
 
 Confirm the location of the database files: -
 
-    mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "USE [testdatabase3]; EXEC sp_helpfile;"
+    mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "USE [testdatabase1]; EXEC sp_helpfile;"
 
 Let's now blow that sql container away: -
 
@@ -93,11 +93,11 @@ Check that the database files are there: -
 Now, as we didn't persist the master database location, we'll need to manually attach the database: -
 
     mssql-cli -S localhost,15799 -U sa -P Testing1122 \
-    -Q "CREATE DATABASE [testdatabase]
+    -Q "CREATE DATABASE [testdatabase1]
         ON PRIMARY
-        (NAME='testdatabase',FILENAME='/var/opt/sqlserver/data/testdatabase.mdf')
+        (NAME='testdatabase1',FILENAME='/var/opt/sqlserver/data/testdatabase1.mdf')
         LOG ON
-        (NAME='testdatabase_log',FILENAME='/var/opt/sqlserver/log/testdatabase_log.ldf')
+        (NAME='testdatabase1_log',FILENAME='/var/opt/sqlserver/log/testdatabase1_log.ldf')
         FOR ATTACH;"
 
 And now confirm the database is there: -
