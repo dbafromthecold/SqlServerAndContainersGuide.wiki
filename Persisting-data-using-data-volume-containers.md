@@ -1,9 +1,11 @@
-In a previous page we went through how to persist databases from one container to another using docker named volumes. In this post I want to go through another option, using data volume containers
+In a previous page we went through how to persist databases from one container to another using docker named volumes. In this post I want to go through another option, using _**data volume containers**_
 
+In this method we create a container with volumes and then mount the volumes from that container to **_another_** container, let's get started.
 
 The first thing to do to get started is to create (not run) a container from an image with a couple of volumes specified.
 
 We don't need SQL running in this container so I'm going to use the ubuntu:18.04 image: -
+
     docker container create --name datastore \
     --volume /var/opt/sqlserver/data \
     --volume /var/opt/sqlserver/log \
@@ -11,52 +13,99 @@ We don't need SQL running in this container so I'm going to use the ubuntu:18.04
     ubuntu:18.04
 
 So here we've created a container with three volumes: -
+
     /var/opt/sqlserver/data
     /var/opt/sqlserver/log
     /var/opt/sqlserver/backups
 
 
 Confirm that the container has been created: -
+
     docker container ls -a
 
 In the background what's happened here is that docker has created us named volumes: -
+
     docker volume ls
 
 
+Now we can spin up a sql container with volume mapped from the data container using the _**--volumes-from**_ flag: -
 
-# spin up a sql container with volume mapped from data container
-docker container run -d \
---publish 15789:1433 \
---volumes-from datastore \
---env ACCEPT_EULA=Y \
---env SA_PASSWORD=Testing1122 \
---env MSSQL_DATA_DIR=/var/opt/sqlserver/data \
---env MSSQL_LOG_DIR=/var/opt/sqlserver/log \
---env MSSQL_BACKUP_DIR=/var/opt/sqlserver/backup \
---name testcontainer5 \
-mcr.microsoft.com/mssql/server:2019-CU5-ubuntu-18.04
+    docker container run -d \
+    --publish 15789:1433 \
+    --volumes-from datastore \
+    --env ACCEPT_EULA=Y \
+    --env SA_PASSWORD=Testing1122 \
+    --env MSSQL_DATA_DIR=/var/opt/sqlserver/data \
+    --env MSSQL_LOG_DIR=/var/opt/sqlserver/log \
+    --env MSSQL_BACKUP_DIR=/var/opt/sqlserver/backup \
+    --name testcontainer1 \
+    mcr.microsoft.com/mssql/server:2019-CU5-ubuntu-18.04
 
+Confirm the sql container is running: -
 
+    docker container ls -a
 
-# confirm container is running
-docker container ls -a --format "table {{.Names }}\t{{ .Image }}\t{{ .Status }}\t{{.Ports}}"
+Now as SQL within the container runs as the mssql user, we'll need to change the owner of the volumes: -
 
+    docker exec -u 0 testcontainer1 chown -R mssql /var/opt/sqlserver
 
+Cool, we're all set to create a database: -
 
-# change the owner of the sqlserver directory
-docker exec -u 0 testcontainer5 chown -R mssql /var/opt/sqlserver
+    mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "CREATE DATABASE [testdatabase1];"
 
+Confirm the location of the database files: -
 
+    mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "USE [testdatabase3]; EXEC sp_helpfile;"
 
-# create a database
-mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "CREATE DATABASE [testdatabase3];"
+Let's now blow that sql container away: -
 
+    docker container rm testcontainer1 -f
 
+Check our containers: -
 
-# view the database files
-mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "USE [testdatabase3]; EXEC sp_helpfile;"
+    docker container ls -a
 
+We still have our data volume container, and we also have the named volumes: -
 
+    docker volume ls
 
-# clean up
-docker container rm $(docker container ls -aq) -f && docker volume prune -f
+So now let's create another container, mapping the volumes from the data volume container again: -
+
+    docker container run -d \
+    --publish 15799:1433 \
+    --volumes-from datastore \
+    --env ACCEPT_EULA=Y \
+    --env SA_PASSWORD=Testing1122 \
+    --env MSSQL_DATA_DIR=/var/opt/sqlserver/data \
+    --env MSSQL_LOG_DIR=/var/opt/sqlserver/log \
+    --env MSSQL_BACKUP_DIR=/var/opt/sqlserver/backup \
+    --name testcontainer2 \
+    mcr.microsoft.com/mssql/server:2019-CU5-ubuntu-18.04
+
+Confirm that the container is up and running: -
+
+    docker container ls -a
+
+Check that the database files are there: -
+
+    docker exec testcontainer2 ls -al /var/opt/sqlserver
+
+Now, as we didn't persist the master database location, we'll need to manually attach the database: -
+
+    mssql-cli -S localhost,15799 -U sa -P Testing1122 \
+    -Q "CREATE DATABASE [testdatabase]
+        ON PRIMARY
+        (NAME='testdatabase',FILENAME='/var/opt/sqlserver/data/testdatabase.mdf')
+        LOG ON
+        (NAME='testdatabase_log',FILENAME='/var/opt/sqlserver/log/testdatabase_log.ldf')
+        FOR ATTACH;"
+
+And now confirm the database is there: -
+
+     mssql-cli -S localhost,15799 -U sa -P Testing1122 -Q "SELECT [name] FROM sys.databases;"
+
+Cool! We've persisted a database from one container to another using a data volume container!
+
+To clean up: -
+
+    docker container rm $(docker container ls -aq) -f && docker volume prune -f
