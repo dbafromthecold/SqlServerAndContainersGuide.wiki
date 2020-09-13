@@ -15,11 +15,6 @@ and have a look at the top three lines of the log: -
 
 [[/images/6.NonrootContainers/sql_non_root_container.png]]
 
-[[/images/6.Non-rootContainers/sql_non_root_container.png]]
-
-
-[[/images/1.QuickStart/2.docker_images.png]]
-
 SQL in 2019 containers no longer runs as the root user. This is a good thing! 
 
 Looking at the mssql processes on the host itself: -
