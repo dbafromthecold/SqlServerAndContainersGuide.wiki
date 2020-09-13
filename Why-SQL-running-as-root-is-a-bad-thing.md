@@ -76,17 +76,21 @@ We can see that the new container is running as root! So jump into the new conta
     docker exec -it testcontainer1 bash
 
 And now add the user to the sudo group: -
+
     adduser andrew sudo
 
 OK, as the container processes were running as root on the host we've not only added the user to the sudo group in the container but as we mounted the /etc/folder from the host, that user is now in the sudo group on the host as well!
 
 Let's check that by exiting the container: -
+
     exit
 
 And exit the user as well: -
+
     exit
 
 Now recheck the sudo group: -
+
     cat /etc/group | grep sudo
 
 The user is there! Because SQL was running as root, we were able to mount the /etc folder into the container and update the sudo group from there, even though we didn't have access on the host itself!
