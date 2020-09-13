@@ -15,7 +15,8 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [Pull down an image and spin up a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-your-first-container)
 
 ### Persisting Data
-[Persisting data using named volumes](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data)
+> [Persisting data using named volumes](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data)
+> [Persisting data using data volume containers](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-data-volume-containers)
 
 ### Building a custom image
 > [Learn how to build a custom SQL Server 2019 container image](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Building-a-custom-image)
