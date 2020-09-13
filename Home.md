@@ -24,7 +24,8 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [Build a custom SQL Server image from scratch](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Build-a-custom-SQL-Server-image-from-scratch)
 
 ### 5.Docker Compose
-> [An introduction to Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Docker-Compose)
+> [An introduction to Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Docker-Compose)<br>
+> [More advanced Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/More-advanced-Docker-Compose)
 
 ### 6. Non-root containers
 > [Why SQL running as root is a bad thing]
