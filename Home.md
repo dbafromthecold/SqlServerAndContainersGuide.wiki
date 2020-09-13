@@ -8,21 +8,22 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 
 ## Contents
 
-### Quick Start
+### 1.Quick Start
 > [Get up and running with SQL Server in a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Quick-Start)<br>
 
-### Running your first container
+### 2.Running your first container
 > [Pull down an image and spin up a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-your-first-container)
 
-### Persisting Data
+### 3.Persisting Data
 > [Persisting data using named volumes](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data)<br>
 > [Persisting data using data volume containers](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-data-volume-containers)<br>
 > [Persisting data using bind mounts (volumes from the host)](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-bind-mounts)
 
-### Building a custom image
+### 4.Building a custom image
 > [Learn how to build a custom SQL Server 2019 container image](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Building-a-custom-image)
 
-### Docker Compose
+### 5.Docker Compose
 > [An introduction to Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Docker-Compose)
 
-
+### 6. Non-root containers
+> [Why SQL running as root is a bad thing]
