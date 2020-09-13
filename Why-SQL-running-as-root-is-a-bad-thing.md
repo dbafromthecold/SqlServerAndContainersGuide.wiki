@@ -14,6 +14,10 @@ and have a look at the top three lines of the log: -
    docker logs testcontainer1 | head -3
 
 [[/images/6.Non-rootContainers/sql_non_root_container.png]]
+
+[[/images/6.Non-rootContainers/sql_non_root_container.png]]
+
+
 [[/images/1.QuickStart/2.docker_images.png]]
 
 SQL in 2019 containers no longer runs as the root user. This is a good thing! 
