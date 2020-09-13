@@ -3,7 +3,6 @@ _N.B. - This article is for containers running on a linux host._
 Let's spin up a SQL 2019 container: -
 
     docker run -d -p 15789:1433 \
-    --volume /etc:/etc \
     --env SA_PASSWORD=Testing1122 \
     --env ACCEPT_EULA=Y \
     --name testcontainer1 \
