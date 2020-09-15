@@ -8,22 +8,22 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 
 ## Contents
 
-### 1.Quick Start
+### 1. Quick Start
 > [Get up and running with SQL Server in a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Quick-Start)<br>
 > [The quick start explained](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Quick-Start-Explained)
 
-### 2.Running your first container
+### 2. Running your first container
 > [Pull down an image and spin up a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-your-first-container)
 
-### 3.Persisting Data
+### 3. Persisting Data
 > [Persisting data using named volumes](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-named-volumes)<br>
 > [Persisting data using data volume containers](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-data-volume-containers)<br>
 > [Persisting data using bind mounts (volumes from the host)](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-bind-mounts)
 
-### 4.Docker Images
+### 4. Docker Images
 > [Learn how to build a custom SQL Server 2019 container image](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Building-a-custom-image)<br>
 > [Build a custom SQL Server image from scratch](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Build-a-custom-SQL-Server-image-from-scratch)
 
-### 5.Docker Compose
+### 5. Docker Compose
 > [An introduction to Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Docker-Compose-Introduction)<br>
 > [More advanced Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/More-advanced-Docker-Compose)
