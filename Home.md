@@ -27,3 +27,6 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 ### 5. Docker Compose
 > [An introduction to Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Docker-Compose-Introduction)<br>
 > [More advanced Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/More-advanced-Docker-Compose)
+
+### 6. Docker Commands
+> Copying files to/from a container
