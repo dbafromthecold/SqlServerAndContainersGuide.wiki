@@ -24,30 +24,30 @@ Navigate to where the docker-compose file is and to spin up a container from our
     
     docker-compose up -d
 
-[[/images/5.DockerCompose/1.docker_compose_up.png]]
+[[/images/5.DockerCompose/Introduction/1.docker_compose_up.png]]
 
 Let's check that the container is running: -
 
     docker container ls -a
 
-[[/images/5.DockerCompose/2.docker_container_ls.png]]
+[[/images/5.DockerCompose/Introduction/2.docker_container_ls.png]]
 
 We also have a custom network created, more on this later: -
 
     docker network ls
 
-[[/images/5.DockerCompose/3.docker_network_ls.png]]
+[[/images/5.DockerCompose/Introduction/3.docker_network_ls.png]]
 
 Let's check that we can connect to SQL within our container: -
 
      mssql-cli -S localhost -U sa -P Testing1122 -Q "SELECT @@VERSION AS [Version];"
 
-[[/images/5.DockerCompose/4.mssql_cli_get_version.png]]
+[[/images/5.DockerCompose/Introduction/4.mssql_cli_get_version.png]]
 
 To remove the container: -
 
     docker-compose down
 
-[[/images/5.DockerCompose/5.docker_compose_down.png]]
+[[/images/5.DockerCompose/Introduction/5.docker_compose_down.png]]
 
 That's a brief introduction to using Docker Compose to spin up a container running SQL Server.
