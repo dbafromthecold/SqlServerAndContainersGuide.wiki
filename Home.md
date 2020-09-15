@@ -29,4 +29,4 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [More advanced Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/More-advanced-Docker-Compose)
 
 ### 6. Docker Commands
-> Copying files to/from a container
+> [Copying files to/from a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Copying-files-to-or-from-a-container)
