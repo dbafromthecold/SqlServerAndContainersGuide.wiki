@@ -12,7 +12,7 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [Get up and running with SQL Server in a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Quick-Start)<br>
 > [The quick start explained](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Quick-Start-Explained)
 
-### 2. Running your first container
+### 2. Running SQL containers
 > [Pull down an image and spin up a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-your-first-container)
 
 ### 3. Persisting Data
