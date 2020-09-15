@@ -20,7 +20,7 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [Persisting data using data volume containers](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-data-volume-containers)<br>
 > [Persisting data using bind mounts (volumes from the host)](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-bind-mounts)
 
-### 4.Building a custom image
+### 4.Docker Images
 > [Learn how to build a custom SQL Server 2019 container image](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Building-a-custom-image)<br>
 > [Build a custom SQL Server image from scratch](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Build-a-custom-SQL-Server-image-from-scratch)
 
