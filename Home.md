@@ -29,5 +29,5 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [More advanced Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/More-advanced-Docker-Compose)
 
 ### 6. Docker Commands
-> [Copying files to/from a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Copying-files-to-and-from-a-container)
+> [Copying files to/from a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Copying-files-to-and-from-a-container)<br>
 > [Viewing container logs](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Viewing-container-logs)
