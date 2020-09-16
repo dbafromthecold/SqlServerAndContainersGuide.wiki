@@ -9,7 +9,7 @@ Let's spin up a container: -
     --name sqlcontainer1 `
     mcr.microsoft.com/mssql/server:2019-CU5-ubuntu-18.04
 
-Confirm that the container is running: -
+Run the following to view the logs: -
 
     docker container logs sqlcontainer1
 
