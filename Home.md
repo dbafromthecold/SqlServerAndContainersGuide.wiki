@@ -30,3 +30,4 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 
 ### 6. Docker Commands
 > [Copying files to/from a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Copying-files-to-and-from-a-container)
+> [Viewing container logs](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Viewing-container-logs)
