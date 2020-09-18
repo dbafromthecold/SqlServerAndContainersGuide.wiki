@@ -13,7 +13,7 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [The quick start explained](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Quick-Start-Explained)
 
 ### 2. Running SQL containers
-> [Pull down an image and spin up a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-your-first-container)
+> [Pull down an image and spin up a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-your-first-container)<br>
 > [Docker environment variables](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Docker-environment-variables)
 
 ### 3. Persisting Data
