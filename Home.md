@@ -14,6 +14,7 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 
 ### 2. Running SQL containers
 > [Pull down an image and spin up a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-your-first-container)
+> [Docker environment variables](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Docker-environment-variables)
 
 ### 3. Persisting Data
 > [Persisting data using named volumes](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Persisting-data-using-named-volumes)<br>
