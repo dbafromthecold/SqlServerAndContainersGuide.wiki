@@ -15,7 +15,7 @@ And we want to copy a backup of a database into that container: -
 
     ls
 
-[[/images/6.DockerCommands/CopyingFiles/1.ViewBackupFileOnHost.png]]
+[[/images/7.DockerCommands/CopyingFiles/1.ViewBackupFileOnHost.png]]
 
 In order to copy the backup files into the container we run: - 
 
@@ -27,12 +27,12 @@ We can check that the backup has been copied in by running: -
 
     docker exec sqlcontainer1 ls -al /var/opt/mssql/data
 
-[[/images/6.DockerCommands/CopyingFiles/2.CheckFileCopiedIntoContainer.png]]
+[[/images/7.DockerCommands/CopyingFiles/2.CheckFileCopiedIntoContainer.png]]
 
 Now, let's copy that file back out of the container, onto our Docker host: -
 
      docker container cp sqlcontainer1:/var/opt/mssql/data/testdatabase.bak C:\temp
 
-[[/images/6.DockerCommands/CopyingFiles/3.CopyFileOutOfContainer.png]]
+[[/images/7.DockerCommands/CopyingFiles/3.CopyFileOutOfContainer.png]]
 
 And that's all there is to it!

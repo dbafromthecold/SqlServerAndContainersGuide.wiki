@@ -13,6 +13,6 @@ Run the following to view the logs: -
 
     docker container logs sqlcontainer1
 
-[[/images/6.DockerCommands/ViewingContainerLogs/1.DockerContainerLog.png]]
+[[/images/7.DockerCommands/ViewingContainerLogs/1.DockerContainerLog.png]]
 
 And there's the SQL error log! Really handy when troubleshooting issues.

@@ -99,7 +99,7 @@ OK, we have our files...let's navigate to them in powershell and spin up a conta
 
 We can see our custom image being built, our custom network being created, and the named volumes: -
 
-[[/images/5.DockerCompose/Advanced/1.RunComposeUp.png]]
+[[/images/6.DockerCompose/Advanced/1.RunComposeUp.png]]
 
 _N.B. - I've cheated slightly with this screenshot as I built the image in the dockerfile beforehand. That's why you see **Using cache** under each step._
 _When run for the first time, you'll see the ubuntu 18.04 pulled down and then SQL being installed._
@@ -111,18 +111,18 @@ Once that's completed we can check everything created by running: -
     docker image ls
     docker container ls
 
-[[/images/5.DockerCompose/Advanced/2.ObjectsCreated.png]]
+[[/images/6.DockerCompose/Advanced/2.ObjectsCreated.png]]
 
 And now we can connect to SQL using: -
 
     mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "SELECT @@VERSION AS [Version];"
 
-[[/images/5.DockerCompose/Advanced/3.GetSqlVersion.png]]
+[[/images/6.DockerCompose/Advanced/3.GetSqlVersion.png]]
 
 Awesome stuff! We can work away with SQL in the container and when we're done: -
 
     docker-compose down
 
-[[/images/5.DockerCompose/Advanced/4.ComposeDown.png]]
+[[/images/6.DockerCompose/Advanced/4.ComposeDown.png]]
 
 That's spin down our container, drop our custom network, but we'll still have the custom image and the named volumes so we can spin another container up and not have lost any of our work!
