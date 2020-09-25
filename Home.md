@@ -25,11 +25,15 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [Learn how to build a custom SQL Server 2019 container image](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Building-a-custom-image)<br>
 > [Build a custom SQL Server image from scratch](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Build-a-custom-SQL-Server-image-from-scratch)
 
-### 5. Docker Compose
+### 5. Container Networking
+> [Running SQL Containers on the default network]()
+> [Running SQL Containers on a custom network]()
+
+### 6. Docker Compose
 > [An introduction to Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Docker-Compose-Introduction)<br>
 > [More advanced Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/More-advanced-Docker-Compose)
 
-### 6. Docker Commands
+### 7. Docker Commands
 > [Copying files to/from a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Copying-files-to-and-from-a-container)<br>
 > [Viewing container logs](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Viewing-container-logs)<br>
 > [Executing commands against a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Executing-commands-against-a-container)
