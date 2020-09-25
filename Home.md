@@ -27,7 +27,7 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 
 ### 5. Container Networking
 > [Running SQL Containers on the default network](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-SQL-containers-on-the-default-network)<br>
-> [Running SQL Containers on a custom network]()
+> [Running SQL Containers on a custom network](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-SQL-containers-on-a-custom-network)
 
 ### 6. Docker Compose
 > [An introduction to Docker Compose](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Docker-Compose-Introduction)<br>
