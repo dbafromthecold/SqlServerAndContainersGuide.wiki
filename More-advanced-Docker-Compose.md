@@ -101,8 +101,8 @@ We can see our custom image being built, our custom network being created, and t
 
 [[/images/5.DockerCompose/Advanced/1.RunComposeUp.png]]
 
-N.B. - I've cheated slightly with this screenshot as I built the image in the dockerfile beforehand. That's why you see Using cache under each step.
-When run for the first time, you'll see the ubuntu 18.04 pulled down and then SQL being installed.
+_N.B. - I've cheated slightly with this screenshot as I built the image in the dockerfile beforehand. That's why you see **Using cache** under each step._
+_When run for the first time, you'll see the ubuntu 18.04 pulled down and then SQL being installed._
 
 Once that's completed we can check everything created by running: -
 
