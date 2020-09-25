@@ -43,7 +43,7 @@ But this can be changed by using the u (user) flag: -
 
     docker container exec -u 0 sqlcontainer1 whoami
 
-[[/images/6.DockerCommands/ExecutingCommands/5.WhoAMI-ROOT.png]]
+[[/images/6.DockerCommands/ExecutingCommands/5.WhoAmI-ROOT.png]]
 
 By setting the user to 0, we can execute commands as root within the container!
 
