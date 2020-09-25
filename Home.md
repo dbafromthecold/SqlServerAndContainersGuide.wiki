@@ -26,7 +26,7 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [Build a custom SQL Server image from scratch](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Build-a-custom-SQL-Server-image-from-scratch)
 
 ### 5. Container Networking
-> [Running SQL Containers on the default network]()
+> [Running SQL Containers on the default network](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-SQL-containers-on-the-default-network)<br>
 > [Running SQL Containers on a custom network]()
 
 ### 6. Docker Compose
