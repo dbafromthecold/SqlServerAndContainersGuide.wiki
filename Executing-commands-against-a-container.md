@@ -15,9 +15,13 @@ Confirm that the container is running: -
 
     docker container ls -a
 
+[[/images/6.DockerCommands/1.RunAContainer.png]]
+
 Ok, let's run some commands against that container. First, let's list the files in the master database location: -
 
     docker container exec sqlcontainer1 ls -al /var/opt/mssql/data
+
+[[/images/6.DockerCommands/2.ListFiles.png]]
 
 So the format of the container exec command is: -
 
@@ -27,13 +31,19 @@ Let's see the processes running within the container: -
 
     docker container exec sqlcontainer1 ps aux
 
+[[/images/6.DockerCommands/3.ListProcesses.png]]
+
 By default, we run commands as the user of the process running in the container: -
 
     docker container exec sqlcontainer1 whoami
 
+[[/images/6.DockerCommands/4.WhoAmI-MSSQL.png]]
+
 But this can be changed by using the u (user) flag: -
 
     docker container exec -u 0 sqlcontainer1 whoami
+
+[[/images/6.DockerCommands/5.WhoAMI-ROOT.png]]
 
 By setting the user to 0, we can execute commands as root within the container!
 
@@ -45,4 +55,8 @@ The i flag gives us an interactive session and the t flag opens a psuedo termina
 
 Using this, we can dig around in the container, run our commands and then exit out: -
 
+    ls /var/opt/mssql/data
+    ps aux
     exit
+
+[[/images/6.DockerCommands/6.JumpIntoTheContainer.png]]
