@@ -1,10 +1,10 @@
 By default, docker provides a bridge network that we deploy containers on when we don't specify any network in our container run statement: -
 
-    docker container run -d \
-    --publish 15789:1433 \
-    --env ACCEPT_EULA=Y \
-    --env SA_PASSWORD=Testing1122 \
-    --name sqlcontainer1 \
+    docker container run -d `
+    --publish 15789:1433 `
+    --env ACCEPT_EULA=Y `
+    --env SA_PASSWORD=Testing1122 `
+    --name sqlcontainer1 `
     mcr.microsoft.com/mssql/server:2019-CU5-ubuntu-18.04
 
 We can view the networks available to us by running: -
@@ -24,16 +24,16 @@ All containers on the default bridge network can communicate via their IP addres
 
 And spin up another two containers with ping installed (this is a custom image running SQL Server 2019 with ping installed): -
 
-    docker container run -d \
-    --env ACCEPT_EULA=Y \
-    --env MSSQL_SA_PASSWORD=Testing1122 \
-    --name sqlcontainer2 \
+    docker container run -d `
+    --env ACCEPT_EULA=Y `
+    --env MSSQL_SA_PASSWORD=Testing1122 `
+    --name sqlcontainer2 `
     ghcr.io/dbafromthecold/customsql2019-tools:cu5
 
-    docker container run -d \
-    --env ACCEPT_EULA=Y \
-    --env MSSQL_SA_PASSWORD=Testing1122 \
-    --name sqlcontainer3 \
+    docker container run -d `
+    --env ACCEPT_EULA=Y `
+    --env MSSQL_SA_PASSWORD=Testing1122 `
+    --name sqlcontainer3 `
     ghcr.io/dbafromthecold/customsql2019-tools:cu5
 
 N.B. - Notice that we haven't specified the --publish flag for either of these containers!
@@ -66,18 +66,18 @@ There is an option we can use to get around this though. Let's blow those contai
 
 And spin up two new containers, using the --add-host flag: -
 
-    docker container run -d \
-    --env ACCEPT_EULA=Y \
-    --env MSSQL_SA_PASSWORD=Testing1122 \
-    --add-host=sqlcontainer5:172.17.0.3 \
-    --name sqlcontainer4 \
+    docker container run -d `
+    --env ACCEPT_EULA=Y `
+    --env MSSQL_SA_PASSWORD=Testing1122 `
+    --add-host=sqlcontainer5:172.17.0.3 `
+    --name sqlcontainer4 `
     ghcr.io/dbafromthecold/customsql2019-tools:cu5
     
-    docker container run -d \
-    --env ACCEPT_EULA=Y \
-    --env MSSQL_SA_PASSWORD=Testing1122 \
-    --add-host=sqlcontainer4:172.17.0.2 \
-    --name sqlcontainer5 \
+    docker container run -d `
+    --env ACCEPT_EULA=Y `
+    --env MSSQL_SA_PASSWORD=Testing1122 `
+    --add-host=sqlcontainer4:172.17.0.2 `
+    --name sqlcontainer5 `
     ghcr.io/dbafromthecold/customsql2019-tools:cu5
 
 What this does is add an entry into the container host file. We can check that by running: -
