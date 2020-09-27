@@ -4,7 +4,7 @@ In the [Persisting Data using Named Volumes](https://github.com/dbafromthecold/S
 
 We had to do this as SQL Server 2019 does not run as root in a container, it runs as the user _**mssql**_ and as such does not have access to that custom location.
 
-So let's build a new container image that already has granted the _**mssql**_ user access to _**/var/opt/sqlserver**_. To do this we use a _**dockerfile**_: -
+So let's build a new container image that already has granted the _**mssql**_ user access to _**/var/opt/sqlserver**_. To do this we use a _**dockerfile**_, which is just a file on our docker host that contains some instructions for the Docker Engine: -
 
 
     FROM mcr.microsoft.com/mssql/server:2019-CU5-ubuntu-18.04
