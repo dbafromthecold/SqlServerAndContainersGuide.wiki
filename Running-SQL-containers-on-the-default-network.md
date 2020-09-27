@@ -1,4 +1,4 @@
-By default, docker provides a bridge network that we deploy containers on when we don't specify any network in our container run statement: -
+By default, docker provides a default bridge network that we deploy containers on when we don't specify any network in our container run statement: -
 
     docker container run -d `
     --publish 15789:1433 `
@@ -8,6 +8,7 @@ By default, docker provides a bridge network that we deploy containers on when w
     mcr.microsoft.com/mssql/server:2019-CU5-ubuntu-18.04
 
 We can view the networks available to us by running: -
+    
     docker network ls
 
 1. bridge - the default network. In Docker, a bridge network is a software bridge that allows all containers connected to it to communicate.
