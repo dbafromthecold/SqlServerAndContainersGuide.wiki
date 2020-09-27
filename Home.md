@@ -2,7 +2,7 @@
 
 This guide will take you through all the different aspects of running SQL Server in a container.
 
-All the code here is run in Docker Desktop on Windows 10, executed in powershell v7. The commands should mostly work on other platforms but they would not have been tested.
+All the code here is run in Docker Desktop on Windows 10 using the WSL2 backend, executed in powershell v7. The commands should mostly work on other platforms but they would not have been tested.
 
 If you have any questions, please contact me at dbafromthecold@gmail.com
 
