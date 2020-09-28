@@ -51,4 +51,6 @@ If we want to see what has been specified in a running container, we can run: -
 
     docker exec sqlcontainer1 printenv
 
+[[/images/2.RunningYourFirstContainer/EnvironmentVariables/1.ViewEnvironmentVariables.png]]
+
 And there's all the environment variables we specified in our docker container run statement! Including the SA password! So be careful who has access to your Docker host, as they can get sensitive information like that.
