@@ -6,7 +6,7 @@ A word of caution with this, we're going to push to a public repository. This me
 
 Ok, let's run through pushing an image to the Docker Hub.
 
-The image we're going to push is the image built in the [previous wiki]().
+The image we're going to push is the image built in the [previous wiki](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Building-a-custom-image).
 
 Here's the image: -
 
@@ -34,7 +34,7 @@ And confirm the image has been tagged: -
 
     docker image ls
 
-[[/images/4.BuildingACustomImage/PushingToTheDockerHub/3.ViewTaggedImages.png]]
+[[/images/4.BuildingACustomImage/PushingToTheDockerHub/3.ViewTaggedImage.png]]
 
 So here we're tagging the iamge with the username dbafromthecold, the repository name testsqlrepository, and adding the tag testimage. Notice that the image ID is the same for the original image and the newly tagged one. We haven't created a new image here, we've just tagged the existing image with a new name.
 
