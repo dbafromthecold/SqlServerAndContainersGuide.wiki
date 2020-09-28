@@ -82,7 +82,7 @@ And then run the following to have a look at the system databases: -
 
 But we don't have to jump into the container at all to run those commands, we could instead run: -
 
-    docker exec sqlcontainer1 /bin/bash -c "ls -al /var/opt/mssql/data"
+    docker exec sqlcontainer1 ls -al /var/opt/mssql/data
 
 [[/images/2.RunningYourFirstContainer/RunningAContainer/9.docker_exec2.png]]
 
