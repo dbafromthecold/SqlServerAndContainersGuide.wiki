@@ -1,6 +1,6 @@
 Now that we've created a custom image we might want to make it available for others to use.
 
-In this post we're going to use the online Docker Hub which is a online container registry where we can store our container images to make them available to others.
+In this post we're going to use the [Docker Hub]((https://hub.docker.com/) which is a online container registry where we can store our container images to make them available to others.
 
 A word of caution with this, we're going to push to a public repository. This means that anyone (and I mean anyone) will be able to pull our image down. So make sure that when you follow this guide, you're not including any sensitive data in your container image.
 
