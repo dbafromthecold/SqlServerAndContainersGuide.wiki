@@ -9,8 +9,8 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 ## Contents
 
 ### 1. Quick Start
-> [Get up and running with SQL Server in a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Quick-Start)<br>
-> [The quick start explained](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Quick-Start-Explained)
+> [Quick Start - Get up and running with SQL Server in a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Quick-Start)<br>
+> [The Quick Start walkthrough](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Quick-Start-Explained)
 
 ### 2. Running SQL containers
 > [Pull down an image and spin up a container](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-your-first-container)<br>
