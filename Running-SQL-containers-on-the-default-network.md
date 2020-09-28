@@ -23,7 +23,7 @@ If we inspect the default bridge network we can see our container attached to it
 
     docker network inspect bridge
 
-[[/images/5.ContainerNetworking/RunningContainersOnDefaultNetwork/3.inspectBridgeNetwork.png]]
+[[/images/5.ContainerNetworking/RunningContainersOnDefaultNetwork/3.InspectBridgeNetwork.png]]
 
 All containers on the default bridge network can communicate via their IP address. Let's blow that first container away: -
 
