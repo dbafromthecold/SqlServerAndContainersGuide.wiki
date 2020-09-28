@@ -23,8 +23,9 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 
 ### 4. Docker Images
 > [Learn how to build a custom SQL Server 2019 container image](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Building-a-custom-image)<br>
-> [Build a custom SQL Server image from scratch](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Build-a-custom-SQL-Server-image-from-scratch)
-> [Pushing an image to the Docker Hub](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Pushing-an-image-to-the-Docker-Hub)
+> [Build a custom SQL Server image from scratch](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Build-a-custom-SQL-Server-image-from-scratch)<br>
+> [Pushing an image to the Docker Hub](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Pushing-an-image-to-the-Docker-Hub)<br>
+> [Exporting and importing container images](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Exporting-Importing-Container-Images)
 
 ### 5. Container Networking
 > [Running SQL Containers on the default network](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-SQL-containers-on-the-default-network)<br>
