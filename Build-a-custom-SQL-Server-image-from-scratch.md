@@ -1,5 +1,6 @@
+In a previous wiki we built a custom SQL Server docker image from the SQL 2019 CU5 image in order to grant permissions to custom directories.
 
-
+In this wiki we'll go through how to build a custom SQL image from "scratch". Ok, not exactly scratch, what we're going to do is start off with the Ubuntu 18.04 image and install SQL on it.
 
 Here is the dockerfile: -
 
