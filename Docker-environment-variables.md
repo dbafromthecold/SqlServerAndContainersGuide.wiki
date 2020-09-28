@@ -31,3 +31,24 @@ N.B. - This information is taken from the official Microsoft documentation [here
 What's really cool is that we can specify these environment variables in a dockerfile so that we can built a custom image with custom values already set so that we don't have to set them again when running a container.
 
 For more information, see [Building a Custom Image](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Building-a-custom-image)
+
+Let's run a container with a bunch of these environment variables specified: -
+
+    docker container run -d `
+    --publish 15789:15789 `
+    --env MSSQL_SA_PASSWORD=Testing1122 `
+    --env ACCEPT_EULA=Y `
+    --env MSSQL_PID="Developer" `
+    --env MSSQL_TCP_PORT=15789 `
+    --env MSSQL_BACKUP_DIR=/var/opt/mssql/data `
+    --env MSSQL_DATA_DIR=/var/opt/mssql/data `
+    --env MSSQL_LOG_DIR=/var/opt/mssql/data `
+    --env MSSQL_AGENT_ENABLED="True" `
+    --name sqlcontainer1 `
+    mcr.microsoft.com/mssql/server:2019-CU5-ubuntu-18.04
+
+If we want to see what has been specified in a running container, we can run: -
+
+    docker exec sqlcontainer1 printenv
+
+And there's all the environment variables we specified in our docker container run statement! Including the SA password! So be careful who has access to your Docker host, as they can get sensitive information like that.
