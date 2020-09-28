@@ -66,6 +66,6 @@ Finally, check that we can connect to SQL within the container: -
 
     mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "SELECT @@VERSION AS [Version];"
 
-[[/images/4.BuildingACustomImage/CustomImageFromScratch/ConnectToSql.png]]
+[[/images/4.BuildingACustomImage/CustomImageFromScratch/5.ConnectToSql.png]]
 
 And that's us connected to SQL running in a container that was built from our custom image!
