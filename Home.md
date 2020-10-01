@@ -1,4 +1,4 @@
-## Welcome to the SQL Server and Containers wiki!
+## Welcome to the SQL Server and Containers Guide!
 
 This guide will take you through all the different aspects of running SQL Server in a container.
 
