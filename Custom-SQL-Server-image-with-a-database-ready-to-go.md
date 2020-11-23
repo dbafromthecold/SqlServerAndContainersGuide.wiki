@@ -25,7 +25,7 @@ It's simple to do but there is one trick to it, let's have a look at a dockerfil
 
 Let's go over the steps in this dockerfile.
 
-1. Building from the Ubuntu 18.04 image
+1. Building from the SQL Server 2019 official image
 2. Switching to the root user
 3. Creating a custom directory for our database
 4. Copying the database files (mdf and ldf) and a script called attach-db.sh into the image
@@ -43,7 +43,7 @@ Let's have a look at that attach-db.sh script: -
     sleep 15s
  
     /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P Testing1122 \
--Q "CREATE DATABASE [testdatabase] ON (FILENAME = '/var/opt/sqlserver/testdatabase.mdf'),(FILENAME = '/var/opt/sqlserver/testdatabase_log.ldf') FOR ATTACH"
+    -Q "CREATE DATABASE [testdatabase] ON (FILENAME = '/var/opt/sqlserver/testdatabase.mdf'),(FILENAME = '/var/opt/sqlserver/testdatabase_log.ldf') FOR ATTACH"
 
 The first thing that script does is wait for SQL to spin up (sleep 15s) and then runs an CREATE DATABASE...FOR ATTACH statement.
 
