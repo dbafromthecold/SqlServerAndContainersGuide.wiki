@@ -49,9 +49,9 @@ The first thing that script does is wait for SQL to spin up (sleep 15s) and then
 
 The reason for this is that a container always needs a process running, otherwise the container will stop.
 
-If we started SQL Server up and then ran the attach script, the attach script becomes the last running process and the container will shut down once it completes.
+If we started SQL Server up and then ran the attach script, the attach script becomes the main running process and the container will shut down once it completes.
 
-So by sleeping for 15 seconds and then starting SQL...SQL becomes the last running process, the script executes the CREATE DATABASE...FOR ATTACH after 15 seconds and the container stays up and running!
+So by sleeping for 15 seconds and then starting SQL...SQL becomes the main running process, the script executes the CREATE DATABASE...FOR ATTACH after 15 seconds and the container stays up and running!
 
 So let's build the image: -
 
