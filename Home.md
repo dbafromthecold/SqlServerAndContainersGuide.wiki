@@ -26,7 +26,8 @@ If you have any questions, please contact me at dbafromthecold@gmail.com
 > [Build a custom SQL Server image from scratch](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Build-a-custom-SQL-Server-image-from-scratch)<br>
 > [Build a custom SQL Server image with a database ready to go](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Custom-SQL-Server-image-with-a-database-ready-to-go)<br>
 > [Pushing an image to the Docker Hub](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Pushing-an-image-to-the-Docker-Hub)<br>
-> [Exporting and importing Docker images](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Exporting-and-Importing-Container-Images)
+> [Exporting and importing Docker images](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Exporting-and-Importing-Container-Images)<br>
+> [Let's go nuts! Creating a custom SQL Server image from scratch with a database ready to go!](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Let's-go-nuts!-Creating-a-custom-SQL-Server-image-from-scratch-with-a-database-ready-to-go!)
 
 ### 5. Container Networking
 > [Running SQL Containers on the default network](https://github.com/dbafromthecold/SqlServerAndContainersGuide/wiki/Running-SQL-containers-on-the-default-network)<br>
