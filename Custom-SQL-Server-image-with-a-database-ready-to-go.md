@@ -81,3 +81,5 @@ Wait for 30 seconds...and our database is there!
     mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "SELECT [name] FROM sys.databases;"
 
 [[/images/4.BuildingACustomImage/CustomImageWithDatabase/4.ViewDatabases.png]]
+
+How powerful is that? We can spin up SQL Server in a container with our databases ready to go! Incredibly useful when deploying development environments.
