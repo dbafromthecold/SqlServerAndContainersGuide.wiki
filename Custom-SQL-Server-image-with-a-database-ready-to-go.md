@@ -40,18 +40,18 @@ That seems the wrong way round yeah? How can we attach a database to SQL before 
 
 Let's have a look at that attach-db.sh script: -
 
-    sleep 15s
+    sleep 30s
  
     /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P Testing1122 \
     -Q "CREATE DATABASE [testdatabase] ON (FILENAME = '/var/opt/sqlserver/testdatabase.mdf'),(FILENAME = '/var/opt/sqlserver/testdatabase_log.ldf') FOR ATTACH"
 
-The first thing that script does is wait for SQL to spin up (sleep 15s) and then runs an CREATE DATABASE...FOR ATTACH statement.
+The first thing that script does is wait for SQL to spin up (sleep 30s) and then runs an CREATE DATABASE...FOR ATTACH statement.
 
 The reason for this is that a container always needs a process running, otherwise the container will stop.
 
 If we started SQL Server up and then ran the attach script, the attach script becomes the main running process and the container will shut down once it completes.
 
-So by sleeping for 15 seconds and then starting SQL...SQL becomes the main running process, the script executes the CREATE DATABASE...FOR ATTACH after 15 seconds and the container stays up and running!
+So by sleeping for 30 seconds and then starting SQL...SQL becomes the main running process, the script executes the CREATE DATABASE...FOR ATTACH after 30 seconds and the container stays up and running!
 
 So let's build the image: -
 
@@ -76,7 +76,7 @@ So now we can run a container from that image: -
 
 [[/images/4.BuildingACustomImage\CustomImageWithDatabase/3.RunContainer.png]]
 
-Wait for 15 seconds...and our database is there!
+Wait for 30 seconds...and our database is there!
 
     mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "SELECT [name] FROM sys.databases;"
 
