@@ -55,11 +55,15 @@ So by sleeping for 15 seconds and then starting SQL...SQL becomes the main runni
 
 So let's build the image: -
 
-    docker build customsqlimage1 .
+    docker build -t customsqlimage1 .
+
+[[/images/4.BuildingACustomImage\CustomImageWithDatabase/1.BuildCustomImage.png]]
 
 And then check that the image is there: -
 
     docker image ls
+
+[[/images/4.BuildingACustomImage\CustomImageWithDatabase/2.ViewImages.png]]
 
 So now we can run a container from that image: -
 
@@ -70,4 +74,10 @@ So now we can run a container from that image: -
     --name sqlcontainer1 `
     customsqlimage1
 
+[[/images/4.BuildingACustomImage\CustomImageWithDatabase/3.RunContainer.png]]
+
 Wait for 15 seconds...and our database is there!
+
+    mssql-cli -S localhost,15789 -U sa -P Testing1122 -Q "SELECT [name] FROM sys.databases;"
+
+[[/images/4.BuildingACustomImage\CustomImageWithDatabase/4.ViewDatabases.png]]
