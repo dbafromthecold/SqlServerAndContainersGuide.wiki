@@ -54,3 +54,23 @@ If we want to see what has been specified in a running container, we can run: -
 [[/images/2.RunningYourFirstContainer/EnvironmentVariables/1.ViewEnvironmentVariables.png]]
 
 And there's all the environment variables we specified in our docker container run statement! Including the SA password! So be careful who has access to your Docker host, as they can get sensitive information like that.
+
+We can also use environment variable files instead of typing out all the --env flags. Firstly, create a file with the variable in it (I called mine C:\temp\sql.env): -
+
+    MSSQL_PID=Developer
+    ACCEPT_EULA=Y
+    MSSQL_AGENT_ENABLED=True
+    MSSQL_DATA_DIR=/var/opt/sqlserver/sqldata
+    MSSQL_LOG_DIR=/var/opt/sqlserver/sqllog
+    MSSQL_BACKUP_DIR=/var/opt/sqlserver/sqlbackups
+
+And now we can reference that file with the --env-file flag: -
+
+    docker container run -d `
+    --publish 15789:1433 `
+    --env MSSQL_SA_PASSWORD=Testing1122 `
+    --env-file C:\temp\var.env `
+    --name sqlcontainer1 `
+    mcr.microsoft.com/mssql/server:2019-CU5-ubuntu-18.04
+
+Much easier!
